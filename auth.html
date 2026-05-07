@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация | Педагог Портфолиосы</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <canvas id="particleCanvas"></canvas>
+    <div class="bg-gradient"></div>
+
+    <div class="auth-container">
+        <a href="index.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> Басты бетке қайту</a>
+        
+        <div class="glass-panel auth-box">
+            <!-- Left Side: Visual/Info -->
+            <div class="auth-visual">
+                <div class="logo mb-20">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>EduSpace</span>
+                </div>
+                <h2>Инновациялық <br>білім беру кеңістігі</h2>
+                <p>Мұғалімдерге, оқушыларға және ата-аналарға арналған бірыңғай платформа. Оқу процесін бақылау, тапсырмаларды орындау және кері байланыс орнату.</p>
+                
+                <div class="role-icons mt-20">
+                    <div class="r-icon"><i class="fa-solid fa-user-tie"></i> Мұғалім</div>
+                    <div class="r-icon"><i class="fa-solid fa-user-graduate"></i> Оқушы</div>
+                    <div class="r-icon"><i class="fa-solid fa-users"></i> Ата-ана</div>
+                </div>
+            </div>
+
+            <!-- Right Side: Forms -->
+            <div class="auth-forms">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" id="tab-login">Кіру</button>
+                    <button class="tab-btn" id="tab-register">Тіркелу</button>
+                </div>
+
+                <!-- Login Form -->
+                <form id="login-form" class="auth-form active-form">
+                    <h3 class="form-title">Қош келдіңіз!</h3>
+                    <p class="form-desc">Жүйеге кіру үшін мәліметтеріңізді енгізіңіз.</p>
+                    
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="text" id="login-email" placeholder="Email немесе Логин" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="login-password" placeholder="Құпия сөз" required>
+                    </div>
+                    <div class="form-options">
+                        <label><input type="checkbox"> Есте сақтау</label>
+                        <a href="#" class="forgot-link">Құпия сөзді ұмыттыңыз ба?</a>
+                    </div>
+                    
+                    <div id="login-error" class="error-msg"></div>
+                    <button type="submit" class="btn btn-primary btn-full mt-20">Кіру</button>
+                </form>
+
+                <!-- Register Form -->
+                <form id="register-form" class="auth-form">
+                    <h3 class="form-title">Жаңа аккаунт</h3>
+                    <p class="form-desc">Платформаға қосылу үшін тіркеліңіз.</p>
+                    
+                    <div class="input-group">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="reg-name" placeholder="Толық аты-жөніңіз" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="reg-email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa-solid fa-id-badge"></i>
+                        <select id="reg-role" required>
+                            <option value="" disabled selected>Рөліңізді таңдаңыз</option>
+                            <option value="student">Оқушы</option>
+                            <option value="parent">Ата-ана</option>
+                            <option value="admin">Мұғалім (Админ)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="reg-password" placeholder="Құпия сөз" required>
+                    </div>
+                    
+                    <div id="reg-error" class="error-msg"></div>
+                    <div id="reg-success" class="success-msg"></div>
+                    <button type="submit" class="btn btn-primary btn-full mt-20">Тіркелу</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

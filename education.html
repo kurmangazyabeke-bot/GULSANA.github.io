@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тәрбие сағаты | Педагог Портфолиосы</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="education.css">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <canvas id="particleCanvas"></canvas>
+    <div class="bg-gradient"></div>
+
+    <!-- Навигация -->
+    <nav class="glass-nav">
+        <div class="logo" onclick="window.location.href='index.html'" style="cursor:pointer;">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>EduSpace</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Басты бет</a></li>
+            <li><a href="education.html" class="active">Тәрбие сағаты</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+        <div class="user-actions">
+            <button class="btn btn-primary" onclick="openLoginModal('Кіру')"><i class="fa-regular fa-user"></i> Профиль</button>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        
+        <!-- 1. Тізім көрінісі (Список уроков) -->
+        <div id="lessons-list-view" class="view-section active-view">
+            <div class="page-header text-center">
+                <h1 class="page-title">Тәрбие <span class="gradient-text">сағаттары</span></h1>
+                <p class="section-desc">Рухани-адамгершілік, патриоттық және экологиялық тәрбиеге арналған сабақтар жинағы.</p>
+            </div>
+
+            <div class="lessons-grid">
+                <!-- Карточка 1 -->
+                <div class="glass-card lesson-card">
+                    <div class="lesson-preview" style="overflow: hidden; border-radius: 20px 20px 0 0;">
+                        <div style="position:relative; width:100%; height:0px; padding-bottom:73.585%">
+                            <iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/1fqonc?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>«7-мамыр — Отан қорғаушылар күні»</h3>
+                        <p>Отан қорғаушылар күніне арналған тәрбие сағаты. Бұл сабақта оқушылар патриоттық тәрбие, ел қорғаушылардың ерлігі және Отанға деген құрмет туралы мәлімет алады.</p>
+                        <button class="btn btn-outline btn-full mt-20" onclick="openLesson(1)">Сабақты көру <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="glass-card lesson-card">
+                    <div class="lesson-preview" style="overflow: hidden; border-radius: 20px 20px 0 0;">
+                        <div style="position:relative; width:100%; height:0px; padding-bottom:73.585%">
+                            <iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/rtopus?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>«Патриоттық тәрбие»</h3>
+                        <p>Оқушыларға патриоттық құндылықтарды насихаттауға арналған тәрбие сағаты. Сабақ барысында елге деген сүйіспеншілік, жауапкершілік және бірлік тақырыптары қарастырылады.</p>
+                        <button class="btn btn-outline btn-full mt-20" onclick="openLesson(2)">Сабақты көру <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="glass-card lesson-card">
+                    <div class="lesson-preview" style="overflow: hidden; border-radius: 20px 20px 0 0;">
+                        <div style="position:relative; width:100%; height:0px; padding-bottom:73.585%">
+                            <iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/33o3oi?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>«Отан — менің мақтанышым»</h3>
+                        <p>Тәрбие сағаты оқушылардың Отанға деген сүйіспеншілігін арттыруға, ұлттық рух пен азаматтық жауапкершілікті қалыптастыруға бағытталған.</p>
+                        <button class="btn btn-outline btn-full mt-20" onclick="openLesson(3)">Сабақты көру <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="glass-card lesson-card">
+                    <div class="lesson-preview" style="overflow: hidden; border-radius: 20px 20px 0 0;">
+                        <div style="position:relative; width:100%; height:0px; padding-bottom:73.585%">
+                            <iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/mtstsd?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>«Бала-ортақ жауапкершілік»</h3>
+                        <p>Ата-аналар мен мектеп арасындағы ынтымақтастықты нығайтуға арналған ата-аналар жиналысы. Бала тәрбиесіндегі ортақ жауапкершілік талқыланады.</p>
+                        <button class="btn btn-outline btn-full mt-20" onclick="openLesson(4)">Сабақты көру <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="glass-card lesson-card">
+                    <div class="lesson-preview" style="overflow: hidden; border-radius: 20px 20px 0 0;">
+                        <!-- Using 73.585% padding to keep the grid uniform, even though the video is vertical -->
+                        <div style="position:relative; width:100%; height:0px; padding-bottom:73.585%">
+                            <iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/7xx3zn?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>«Менің тату отбасым»</h3>
+                        <p>Отбасындағы татулық пен сыйластықтың маңызына арналған ата-аналар жиналысы. Бала үшін ата-ананың үлгі екенін түсіндіру мақсатында өтеді.</p>
+                        <button class="btn btn-outline btn-full mt-20" onclick="openLesson(5)">Сабақты көру <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Толық сабақ көрінісі (Детальная страница урока) -->
+        <div id="lesson-detail-view" class="view-section">
+            <button class="btn btn-secondary back-btn" onclick="closeLesson()"><i class="fa-solid fa-arrow-left"></i> Тізімге қайту</button>
+            
+            <!-- Прогресс бар -->
+            <div class="progress-wrapper">
+                <div class="progress-text">
+                    <span>Сабақ прогресі</span>
+                    <span id="progress-percentage">0%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="lesson-progress"></div>
+                </div>
+            </div>
+
+            <!-- Заголовок -->
+            <div class="detail-header">
+                <span class="category-badge bg-blue" id="detail-category">Патриоттық тәрбие</span>
+                <h2 id="detail-title">«Тәуелсіздік – ең басты құндылығымыз»</h2>
+            </div>
+
+            <!-- Видео плеер -->
+            <div class="video-container glass-panel" style="padding:0; overflow:hidden; background: #000;" id="dynamic-video-container">
+                <!-- Video content is injected here via JS -->
+                <div style="position:relative; width:100%; height:0px; padding-bottom:73.585%">
+                    <iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/1fqonc?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe>
+                </div>
+            </div>
+
+            <!-- Контент урока -->
+            <div class="lesson-tabs">
+                <button class="lesson-tab active" onclick="switchTab('description')">Сипаттама</button>
+                <button class="lesson-tab" onclick="switchTab('materials')">Материалдар</button>
+                <button class="lesson-tab" onclick="switchTab('tasks')">Задания</button>
+            </div>
+
+            <div class="lesson-content-area glass-panel">
+                <div id="tab-description" class="tab-pane active">
+                    <h3>Сабақтың мақсаты</h3>
+                    <p id="detail-objective">Оқушыларға тәуелсіздіктің мәні мен маңызын түсіндіру. Отанға деген сүйіспеншіліктерін арттыру, еліміздің тарихына құрметпен қарауға тәрбиелеу.</p>
+                    <h3 class="mt-20">Лекция материалдары (Толық ақпарат)</h3>
+                    <div id="detail-topics" class="lecture-container mt-15">
+                        <!-- Лекциялар осында JavaScript арқылы жүктеледі -->
+                    </div>
+                </div>
+                
+                <div id="tab-materials" class="tab-pane">
+                    <h3>Қосымша материалдар</h3>
+                    <div class="materials-list mt-20">
+                        <a href="#" class="material-item">
+                            <i class="fa-solid fa-file-pdf text-purple"></i>
+                            <div class="mat-info">
+                                <h4>Сабақ жоспары.pdf</h4>
+                                <span>2.4 MB</span>
+                            </div>
+                            <i class="fa-solid fa-download download-icon"></i>
+                        </a>
+                        <a href="#" class="material-item">
+                            <i class="fa-solid fa-file-powerpoint text-blue"></i>
+                            <div class="mat-info">
+                                <h4>Презентация.pptx</h4>
+                                <span>5.1 MB</span>
+                            </div>
+                            <i class="fa-solid fa-download download-icon"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div id="tab-tasks" class="tab-pane">
+                    <h3>Практикалық тапсырмалар (Задания)</h3>
+                    <p>Видеоны көргеннен кейін келесі тапсырмаларды орындаңыз:</p>
+                    <div class="task-box mt-20">
+                        <h4>1-тапсырма. Эссе жазу</h4>
+                        <p>«Тәуелсіздік менің көзіммен» тақырыбында 150 сөзден тұратын эссе жазыңыз.</p>
+                        <button class="btn btn-outline mt-20"><i class="fa-solid fa-upload"></i> Файлды жүктеу</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Блок Теста -->
+            <div class="test-section glass-panel" id="test-section">
+                <div class="locked-overlay" id="test-locked-overlay">
+                    <div class="locked-content">
+                        <i class="fa-solid fa-lock lock-icon"></i>
+                        <h3>Тест жабық</h3>
+                        <p>Тест тапсыру үшін алдымен бейнесабақты толық көріп шығуыңыз қажет.</p>
+                        <div class="video-progress-hint">
+                            Видео қаралды: <span id="hint-progress">0%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="test-container" id="test-container">
+                    <div class="test-header">
+                        <h3><i class="fa-solid fa-list-check text-purple"></i> Білімді тексеру тесті</h3>
+                        <span class="test-timer" id="test-status">Өтуде...</span>
+                    </div>
+                    
+                    <div id="quiz-content">
+                        <!-- Сұрақ 1 -->
+                        <div class="question-block">
+                            <h4>1. Қазақстан өз Тәуелсіздігін қай жылы жариялады?</h4>
+                            <div class="options-group">
+                                <label class="option-label">
+                                    <input type="radio" name="q1" value="a"> 1990 жыл
+                                </label>
+                                <label class="option-label">
+                                    <input type="radio" name="q1" value="b"> 1991 жыл
+                                </label>
+                                <label class="option-label">
+                                    <input type="radio" name="q1" value="c"> 1992 жыл
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Сұрақ 2 -->
+                        <div class="question-block">
+                            <h4>2. Мемлекеттік рәміздерге нелер жатады?</h4>
+                            <div class="options-group">
+                                <label class="option-label">
+                                    <input type="radio" name="q2" value="a"> Ту, Елтаңба, Әнұран
+                                </label>
+                                <label class="option-label">
+                                    <input type="radio" name="q2" value="b"> Конституция, Ту
+                                </label>
+                                <label class="option-label">
+                                    <input type="radio" name="q2" value="c"> Тіл, Дін, Дәстүр
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Сұрақ 3 -->
+                        <div class="question-block">
+                            <h4>3. Патриотизм дегеніміз не?</h4>
+                            <div class="options-group">
+                                <label class="option-label">
+                                    <input type="radio" name="q3" value="a"> Шет тілдерін білу
+                                </label>
+                                <label class="option-label">
+                                    <input type="radio" name="q3" value="b"> Тек өз пайдасын ойлау
+                                </label>
+                                <label class="option-label">
+                                    <input type="radio" name="q3" value="c"> Отанға деген сүйіспеншілік пен адалдық
+                                </label>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-large mt-20" onclick="submitTest()">Тестті аяқтау</button>
+                    </div>
+
+                    <!-- Результат -->
+                    <div id="quiz-result" style="display: none;" class="text-center">
+                        <div class="result-circle">
+                            <span id="score-text">0/3</span>
+                        </div>
+                        <h3 id="result-message" class="mt-20">Нәтиже</h3>
+                        <p id="result-desc">Сіздің жауаптарыңыз сақталды.</p>
+                        <button class="btn btn-outline mt-20" onclick="resetTest()"><i class="fa-solid fa-rotate-right"></i> Қайта тапсыру</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="glass-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 Педагог Портфолиосы. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <script src="particles.js"></script>
+    <script src="education.js"></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Педагог Портфолиосы | Инновациялық Білім</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <canvas id="particleCanvas"></canvas>
+    <div class="bg-gradient"></div>
+
+    <!-- Навигация -->
+    <nav class="glass-nav">
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>EduSpace</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Басты бет</a></li>
+            <li><a href="#about-site">Сайт туралы</a></li>
+            <li><a href="#about-teacher">Мұғалім туралы</a></li>
+            <li><a href="#features">Мүмкіндіктер</a></li>
+        </ul>
+        <div class="user-actions">
+            <button class="btn btn-primary" onclick="openLoginModal('Кіру')"><i class="fa-regular fa-user"></i> Кіру / Тіркелу</button>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 1. Главный экран (Hero Section) -->
+        <section id="home" class="hero section-reveal">
+            <div class="hero-content glass-panel">
+                <div class="hero-badge">Сайт-портфолио</div>
+                <h1 class="hero-title">Заманауи <br><span class="gradient-text">Білім Беру</span> Платформасы</h1>
+                <p class="hero-subtitle">Мұғалімдер, оқушылар және ата-аналарға арналған бірыңғай инновациялық кеңістік. Білім әлеміне бірге қадам басайық.</p>
+                <div class="hero-buttons-grid">
+                    <a href="education.html" class="btn btn-outline btn-hero"><i class="fa-solid fa-users"></i> Тәрбие сағаты</a>
+                    <a href="gallery.html" class="btn btn-outline btn-hero"><i class="fa-solid fa-images"></i> Фотогалерея</a>
+                    <a href="#" class="btn btn-primary btn-hero" onclick="openLoginModal('Кіру')"><i class="fa-solid fa-right-to-bracket"></i> Кіру / Тіркелу</a>
+                </div>
+            </div>
+            <div class="hero-image modern-showcase">
+                <div class="glow-orb"></div>
+                
+                <!-- Main Big Card -->
+                <div class="showcase-main glass-panel float-anim">
+                    <div class="showcase-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                        <div class="s-title">EduSpace Жүйесі</div>
+                    </div>
+                    <div class="showcase-body">
+                        <div class="s-chart">
+                            <div class="bar" style="height: 40%"></div>
+                            <div class="bar" style="height: 70%"></div>
+                            <div class="bar" style="height: 50%"></div>
+                            <div class="bar active-bar" style="height: 100%"></div>
+                            <div class="bar" style="height: 80%"></div>
+                            <div class="bar" style="height: 60%"></div>
+                        </div>
+                        <div class="s-stats">
+                            <div class="s-box">
+                                <div class="s-icon text-blue bg-blue-light"><i class="fa-solid fa-users"></i></div>
+                                <div>
+                                    <h5>Интерактивті</h5>
+                                    <span>Оқушылармен</span>
+                                </div>
+                            </div>
+                            <div class="s-box">
+                                <div class="s-icon text-purple bg-purple-light"><i class="fa-solid fa-laptop-code"></i></div>
+                                <div>
+                                    <h5>Цифрлы</h5>
+                                    <span>Платформа</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Floating Element 1 -->
+                <div class="showcase-float sc-float-1 glass-card float-anim delay-1">
+                    <div class="f-icon bg-green-light text-green"><i class="fa-solid fa-chart-pie"></i></div>
+                    <div class="f-text">
+                        <h4>Мониторинг</h4>
+                        <p>Толық бақылау</p>
+                    </div>
+                </div>
+
+                <!-- Floating Element 2 -->
+                <div class="showcase-float sc-float-2 glass-card float-anim delay-2">
+                    <div class="f-icon bg-blue-light text-blue"><i class="fa-solid fa-award"></i></div>
+                    <div class="f-text">
+                        <h4>Сапалы білім</h4>
+                        <p>Үздік нәтиже</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Блок “Сайт туралы” -->
+        <section id="about-site" class="section-padding section-reveal">
+            <div class="glass-panel horizontal-panel">
+                <div class="panel-visual bg-blue-light">
+                    <div class="circle-illustration">
+                        <i class="fa-solid fa-globe text-blue"></i>
+                    </div>
+                </div>
+                <div class="panel-content">
+                    <h2 class="section-title">Сайт <span class="gradient-text">туралы</span></h2>
+                    <p class="large-text">Бұл — педагогтің жеке білім беру платформасы.</p>
+                    <p>Платформа оқу үрдісін заманауи талаптарға сай ұйымдастыруға, оқушылардың танымдық қызығушылығын арттыруға және ата-аналармен тығыз байланыс орнатуға бағытталған. Мұнда барлық қажетті оқу-әдістемелік материалдар, интерактивті тапсырмалар мен бағалау құралдары жинақталған.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Блок “Мұғалім туралы” -->
+        <section id="about-teacher" class="section-padding section-reveal">
+            <div class="section-header text-center">
+                <h2 class="section-title">Мұғалім <span class="gradient-text">туралы</span></h2>
+            </div>
+            <div class="teacher-profile">
+                <div class="teacher-photo-container">
+                    <div class="photo-frame">
+                        <img src="Г.jpeg" alt="Мұғалім портреті" class="teacher-img">
+                    </div>
+                    <div class="floating-badge badge-1 float-anim">
+                        <i class="fa-solid fa-award"></i> Жоғары санат
+                    </div>
+                    <div class="floating-badge badge-2 float-anim delay-1">
+                        <i class="fa-solid fa-briefcase"></i> 10+ жыл тәжірибе
+                    </div>
+                </div>
+                <div class="teacher-info glass-panel">
+                    <h3>Гүлсана</h3>
+                    <h4 class="text-blue">Жаратылыстану пәндерінің мұғалімі</h4>
+                    <p class="bio">
+                        Заманауи педагогикалық технологияларды меңгерген, оқушылардың креативті ойлауын дамытуға бағытталған жаңашыл ұстаз. Менің басты мақсатым — әр баладағы жасырын талантты ашу және олардың жарқын болашағына жол сілтеу.
+                    </p>
+                    <div class="achievements">
+                        <div class="achievement-item">
+                            <i class="fa-solid fa-graduation-cap text-blue"></i>
+                            <div>
+                                <h5>Олимпиада жүлдегерлері</h5>
+                                <span>Республикалық деңгейдегі 15+ оқушы</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Блок “Мүмкіндіктер” -->
+        <section id="features" class="section-padding section-reveal">
+            <div class="section-header text-center">
+                <h2 class="section-title">Платформа <span class="gradient-text">Мүмкіндіктері</span></h2>
+                <p class="section-desc">Оқу мен оқытуды тиімді ететін заманауи құралдар.</p>
+            </div>
+            <div class="features-grid">
+                <div class="glass-card feature-card">
+                    <div class="card-icon purple-bg"><i class="fa-solid fa-circle-play"></i></div>
+                    <h3>Видеоуроки</h3>
+                    <p>Күрделі тақырыптарды анимациялармен және нақты мысалдармен түсіндіретін авторлық бейнематериалдар.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="card-icon blue-bg"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Тесттер</h3>
+                    <p>Оқушылардың білімін автоматты түрде тексеріп, нәтижесін сол сәтте көрсететін интерактивті тапсырмалар.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="card-icon turquoise-bg"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Мониторинг</h3>
+                    <p>Оқушылардың үлгерімін, белсенділігін және даму динамикасын қадағалауға арналған админ панель.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="card-icon green-bg"><i class="fa-solid fa-folder-open"></i></div>
+                    <h3>Материалдар</h3>
+                    <p>Презентациялар, конспектілер, зертханалық жұмыстар және қосымша оқуға арналған электронды ресурстар.</p>
+                </div>
+                <div class="glass-card feature-card" style="grid-column: 1 / -1; max-width: 500px; margin: 0 auto;">
+                    <div class="card-icon" style="background: linear-gradient(135deg, #ff9a9e, #fecfef);"><i class="fa-solid fa-image"></i></div>
+                    <h3>Галерея</h3>
+                    <p>Сынып өмірінен, ашық сабақтардан және мектептен тыс іс-шаралардан естелік суреттер топтамасы.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал (Футер) -->
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>EduSpace</span>
+                </div>
+                <p class="mt-20">Заманауи білім беру платформасы. Әрбір оқушының әлеуетін ашуға бағытталған.</p>
+                <div class="social-links mt-20">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Бөлімдер</h3>
+                <ul>
+                    <li><a href="#about-site">Сайт туралы</a></li>
+                    <li><a href="#about-teacher">Мұғалім туралы</a></li>
+                    <li><a href="#features">Мүмкіндіктер</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Пайдаланушылар</h3>
+                <ul>
+                    <li><a href="#" onclick="openLoginModal('Мұғалім (Админ)')">Мұғалім кабинеті</a></li>
+                    <li><a href="#" onclick="openLoginModal('Оқушы')">Оқушы кабинеті</a></li>
+                    <li><a href="#" onclick="openLoginModal('Ата-ана')">Ата-аналарға</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Педагог Портфолиосы. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно входа -->
+    <div id="loginModal" class="modal-overlay">
+        <div class="glass-panel modal-content">
+            <button class="close-modal" onclick="closeLoginModal()"><i class="fa-solid fa-xmark"></i></button>
+            <h2 id="modalTitle">Жүйеге кіру</h2>
+            <p class="modal-subtitle">Білім беру платформасына қосылыңыз</p>
+            
+            <div class="auth-tabs">
+                <button class="tab-btn active">Кіру</button>
+                <button class="tab-btn">Тіркелу</button>
+            </div>
+
+            <form class="login-form" onsubmit="event.preventDefault(); closeLoginModal();">
+                <div class="input-group">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="text" placeholder="Логин немесе Email" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Құпия сөз" required>
+                </div>
+                <div class="form-options">
+                    <label><input type="checkbox"> Есте сақтау</label>
+                    <a href="#" class="forgot-link">Құпия сөзді ұмыттыңыз ба?</a>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full mt-20">Жүйеге кіру</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

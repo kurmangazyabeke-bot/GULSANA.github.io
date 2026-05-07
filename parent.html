@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ата-ана Кабинеті | Педагог Портфолиосы</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="parent.css">
+</head>
+
+<body>
+    <div class="bg-gradient"></div>
+
+    <div class="parent-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-people-roof text-green"></i>
+                    <span>ParentSpace</span>
+                </div>
+            </div>
+
+            <div class="user-profile-mini">
+                <div class="avatar bg-green" id="parent-avatar">А</div>
+                <div class="user-info">
+                    <h4 id="parent-name">Ата-ана</h4>
+                    <span class="role-badge">Ата-ана</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link active" data-target="view-overview"><i class="fa-solid fa-chart-line"></i>
+                    Бақылау тақтасы</a>
+                <a href="#" class="nav-link" data-target="view-progress"><i class="fa-solid fa-list-check"></i> Оқу
+                    үлгерімі</a>
+                <a href="#" class="nav-link" data-target="view-communication"><i class="fa-solid fa-comments"></i>
+                    Мұғаліммен байланыс</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="nav-link"><i class="fa-solid fa-globe"></i> Сайтқа өту</a>
+                <button class="btn btn-outline btn-full mt-20" onclick="logout()"><i
+                        class="fa-solid fa-right-from-bracket"></i> Шығу</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="parent-main">
+            <header class="parent-header glass-panel mb-20">
+                <h2 id="page-title">Бақылау тақтасы</h2>
+                <div class="header-tools">
+                    <div class="notification-btn" onclick="toggleNotifications()">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="badge" id="notif-badge">3</span>
+
+                        <!-- Notifications Dropdown -->
+                        <div class="notif-dropdown glass-panel" id="notif-dropdown">
+                            <h4 class="notif-title">Уведомления</h4>
+                            <ul class="notif-list">
+                                <li class="unread">
+                                    <div class="n-icon bg-green"><i class="fa-solid fa-check"></i></div>
+                                    <div class="n-text">
+                                        <p>Бекзат биологиядан тестті "5" деген бағаға тапсырды.</p>
+                                        <span>10 мин бұрын</span>
+                                    </div>
+                                </li>
+                                <li class="unread">
+                                    <div class="n-icon bg-red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                                    <div class="n-text">
+                                        <p>Назар аударыңыз: География эссесінің мерзімі ертең аяқталады!</p>
+                                        <span>2 сағат бұрын</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="n-icon bg-blue"><i class="fa-solid fa-video"></i></div>
+                                    <div class="n-text">
+                                        <p>Жаңа видеосабақ қаралды: "Литосфера".</p>
+                                        <span>Кеше</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- VIEW: Overview -->
+            <div id="view-overview" class="parent-view active-view">
+                <!-- Child Profile Banner -->
+                <div class="child-banner glass-card mb-20">
+                    <div class="child-info-flex">
+                        <div class="child-avatar">Б</div>
+                        <div>
+                            <h2 class="mb-5">Бекзаттың үлгерімі</h2>
+                            <p class="text-muted">Сынып: 8 "А" | Сынып жетекшісі: Гүлсана</p>
+                        </div>
+                    </div>
+                    <div class="child-status bg-green-light text-green">
+                        <i class="fa-solid fa-circle-check"></i> Балаңыз сабақты жақсы оқып жатыр!
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="glass-card stat-card border-green">
+                        <div class="stat-info">
+                            <h3>Орташа бағасы</h3>
+                            <p class="stat-num text-green">4.8</p>
+                        </div>
+                        <div class="stat-icon bg-green-light text-green"><i class="fa-solid fa-star"></i></div>
+                    </div>
+                    <div class="glass-card stat-card border-blue">
+                        <div class="stat-info">
+                            <h3>Сабаққа қатысу</h3>
+                            <p class="stat-num text-blue">98%</p>
+                        </div>
+                        <div class="stat-icon bg-blue-light text-blue"><i class="fa-solid fa-calendar-check"></i></div>
+                    </div>
+                    <div class="glass-card stat-card border-red">
+                        <div class="stat-info">
+                            <h3>Қарыз тапсырма</h3>
+                            <p class="stat-num text-red">1</p>
+                        </div>
+                        <div class="stat-icon bg-red-light text-red"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                    </div>
+                </div>
+
+                <div class="charts-grid mt-20">
+                    <div class="glass-card chart-container">
+                        <h3><i class="fa-solid fa-chart-column text-blue"></i> Апталық белсенділік</h3>
+                        <canvas id="childActivityChart"></canvas>
+                    </div>
+                    <div class="glass-card panel-card recent-activity">
+                        <h3><i class="fa-solid fa-bolt text-orange"></i> Соңғы әрекеттер</h3>
+                        <ul class="timeline mt-20">
+                            <li>
+                                <div class="t-dot bg-green"></div>
+                                <div class="t-content">
+                                    <h4>Тест тапсырды: Биология</h4>
+                                    <p>Нәтиже: 100% (5/5)</p>
+                                    <span class="t-time">Бүгін, 14:30</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="t-dot bg-blue"></div>
+                                <div class="t-content">
+                                    <h4>Сабақ қаралды</h4>
+                                    <p>"Жасуша құрылысы" (Толық қаралды)</p>
+                                    <span class="t-time">Бүгін, 13:15</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="t-dot bg-purple"></div>
+                                <div class="t-content">
+                                    <h4>Үй тапсырмасы жіберілді</h4>
+                                    <p>Химия: Зертханалық жұмыс №2</p>
+                                    <span class="t-time">Кеше, 19:45</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIEW: Progress & Results -->
+            <div id="view-progress" class="parent-view">
+                <div class="dash-grid">
+                    <div class="glass-card panel-card">
+                        <h3 class="mb-20"><i class="fa-solid fa-spell-check text-green"></i> Тест нәтижелері</h3>
+                        <table class="parent-table">
+                            <thead>
+                                <tr>
+                                    <th>Пән / Тақырып</th>
+                                    <th>Баға</th>
+                                    <th>Мұғалім пікірі</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Биология: Жасуша</td>
+                                    <td><span class="badge-sm bg-green">Өте жақсы (5)</span></td>
+                                    <td class="text-muted text-sm">Тақырыпты өте жақсы түсінген.</td>
+                                </tr>
+                                <tr>
+                                    <td>География: Литосфера</td>
+                                    <td><span class="badge-sm bg-blue">Жақсы (4)</span></td>
+                                    <td class="text-muted text-sm">Картамен жұмысты жақсарту керек.</td>
+                                </tr>
+                                <tr>
+                                    <td>Химия: Бейметалдар</td>
+                                    <td><span class="badge-sm bg-red">Қанағаттанарлықсыз (2)</span></td>
+                                    <td class="text-muted text-sm">Тақырыпты қайта қарап шығу керек.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="glass-card panel-card">
+                        <h3 class="mb-20"><i class="fa-solid fa-list-check text-purple"></i> Үй тапсырмалары</h3>
+                        <div class="hw-item border-red mb-15">
+                            <div class="flex-between">
+                                <h4>География эссесі</h4>
+                                <span class="badge-sm bg-red">Орындалмады</span>
+                            </div>
+                            <p class="text-sm mt-5">Дедлайн: Ертең 23:59</p>
+                        </div>
+                        <div class="hw-item border-green mb-15">
+                            <div class="flex-between">
+                                <h4>Химия есептері</h4>
+                                <span class="badge-sm bg-green">Орындалды</span>
+                            </div>
+                            <p class="text-sm mt-5">Бағаланды: 5</p>
+                        </div>
+                        <div class="hw-item border-orange">
+                            <div class="flex-between">
+                                <h4>Тәрбие сағаты эссесі</h4>
+                                <span class="badge-sm bg-orange">Тексерілуде</span>
+                            </div>
+                            <p class="text-sm mt-5">Кеше жіберілді</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIEW: Communication -->
+            <div id="view-communication" class="parent-view">
+                <div class="glass-card chat-container">
+                    <div class="chat-header border-bottom">
+                        <div class="flex-between align-center">
+                            <div class="teacher-profile">
+                                <div class="avatar bg-purple" style="width:40px;height:40px;font-size:1.2rem;">Г</div>
+                                <div>
+                                    <h4 style="margin-bottom:2px;">Гүлсана</h4>
+                                    <span class="text-green text-sm">Онлайн</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline btn-sm"><i class="fa-solid fa-phone"></i> Қоңырау
+                                шалу</button>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages">
+                        <div class="message received">
+                            <div class="msg-content">
+                                Саламатсыз ба! Бекзат бүгін сабаққа белсенді қатысты. Үй тапсырмасын уақытылы орындады.
+                            </div>
+                            <span class="msg-time">Кеше, 18:30</span>
+                        </div>
+
+                        <div class="message sent">
+                            <div class="msg-content">
+                                Сәлеметсіз бе! Өте жақсы жаңалық, рақмет сізге. Келесі аптадағы ашық сабаққа қатысамыз.
+                            </div>
+                            <span class="msg-time">Кеше, 19:00</span>
+                        </div>
+
+                        <div class="message received">
+                            <div class="msg-content">
+                                Жақсы, күтеміз. Ескерту: Ертең географиядан эссе тапсыру керек екенін ұмытпаңыздар.
+                            </div>
+                            <span class="msg-time">Бүгін, 10:15</span>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-area border-top">
+                        <div class="input-wrapper">
+                            <button class="icon-btn"><i class="fa-solid fa-paperclip"></i></button>
+                            <input type="text" placeholder="Хабарлама жазыңыз..." id="chat-input">
+                            <button class="btn btn-primary" onclick="sendMessage()"><i
+                                    class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="parent.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотогалерея | Педагог Портфолиосы</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+    <div class="bg-gradient"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>EduSpace</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Басты бет</a></li>
+            <li><a href="education.html">Тәрбие сағаты</a></li>
+            <li><a href="gallery.html" class="active">Фотогалерея</a></li>
+        </ul>
+        <div class="user-actions">
+            <button class="btn btn-primary" onclick="openLoginModal('Кіру')"><i class="fa-regular fa-user"></i> Кіру / Тіркелу</button>
+        </div>
+    </nav>
+
+    <main class="gallery-container section-padding">
+        <div class="section-header text-center section-reveal mt-20">
+            <h2 class="section-title"><span class="gradient-text">Фотогалерея</span></h2>
+            <p class="section-desc">Сынып өмірі, ашық сабақтар мен іс-шаралардан естелік суреттер.</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Images will be dynamically loaded via JavaScript -->
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-nav prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Full screen image" id="lightboxImg">
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+    <script src="gallery.js"></script>
+</body>
+</html>

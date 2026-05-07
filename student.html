@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оқушы Кабинеті | Педагог Портфолиосы</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+
+    <div class="student-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fa-solid fa-user-graduate text-blue"></i>
+                    <span>StudentSpace</span>
+                </div>
+            </div>
+
+            <div class="user-profile-mini">
+                <div class="avatar bg-blue" id="student-avatar">О</div>
+                <div class="user-info">
+                    <h4 id="student-name">Оқушы</h4>
+                    <span class="role-badge">Оқушы</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link active" data-target="view-overview"><i class="fa-solid fa-chart-pie"></i> Жалпы шолу</a>
+                <a href="#" class="nav-link" data-target="view-lessons"><i class="fa-solid fa-book-open"></i> Менің сабақтарым</a>
+                <a href="#" class="nav-link" data-target="view-tasks"><i class="fa-solid fa-list-check"></i> Тапсырмалар</a>
+                <a href="#" class="nav-link" data-target="view-achievements"><i class="fa-solid fa-medal"></i> Жетістіктер</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="nav-link"><i class="fa-solid fa-globe"></i> Сайтқа өту</a>
+                <button class="btn btn-outline btn-full mt-20" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Шығу</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="student-main">
+            <header class="student-header glass-panel mb-20">
+                <h2 id="page-title">Жалпы шолу</h2>
+                <div class="header-tools">
+                    <div class="notification-btn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="badge">2</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- VIEW: Overview -->
+            <div id="view-overview" class="student-view active-view">
+                <!-- Welcome Banner -->
+                <div class="welcome-banner glass-card bg-blue-gradient text-white mb-20">
+                    <div class="welcome-text">
+                        <h2 class="mb-10">Сәлем, <span id="welcome-name">Оқушы</span>! 👋</h2>
+                        <p>Бүгін жаңа нәрсе үйренуге тамаша күн! Сенің <strong>2</strong> аяқталмаған сабағың бар.</p>
+                        <button class="btn btn-secondary mt-20" onclick="document.querySelector('[data-target=\'view-lessons\']').click()">Сабақты жалғастыру</button>
+                    </div>
+                    <div class="welcome-illustration">
+                        <i class="fa-solid fa-rocket float-anim"></i>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Stats Column -->
+                    <div class="stats-column">
+                        <div class="glass-card stat-card">
+                            <div class="stat-info">
+                                <h3>Орташа ұпай</h3>
+                                <p class="stat-num text-green">4.8</p>
+                            </div>
+                            <div class="progress-circle p96"><span>96%</span></div>
+                        </div>
+                        <div class="glass-card stat-card mt-20">
+                            <div class="stat-info">
+                                <h3>Қаралған сабақтар</h3>
+                                <p class="stat-num text-blue">14/20</p>
+                            </div>
+                            <div class="stat-icon bg-blue-light text-blue"><i class="fa-solid fa-video"></i></div>
+                        </div>
+                        <div class="glass-card stat-card mt-20">
+                            <div class="stat-info">
+                                <h3>Орындалған тесттер</h3>
+                                <p class="stat-num text-purple">8</p>
+                            </div>
+                            <div class="stat-icon bg-purple-light text-purple"><i class="fa-solid fa-check-double"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Main Progress & Activity -->
+                    <div class="activity-column">
+                        <div class="glass-card panel-card mb-20">
+                            <h3>Жалпы оқу прогресі</h3>
+                            <div class="progress-container mt-20">
+                                <div class="flex-between mb-10">
+                                    <span class="text-muted font-bold">Курсты аяқтау деңгейі</span>
+                                    <span class="text-blue font-bold">70%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-fill bg-blue" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="glass-card panel-card">
+                            <h3><i class="fa-solid fa-clock text-blue"></i> Аяқталмаған сабақтар</h3>
+                            <ul class="lesson-list mt-20">
+                                <li>
+                                    <div class="lesson-icon bg-green"><i class="fa-solid fa-leaf"></i></div>
+                                    <div class="lesson-details">
+                                        <h4>Биология: Жасуша құрылысы</h4>
+                                        <div class="mini-progress"><div class="fill bg-green" style="width: 80%;"></div></div>
+                                        <span>80% қаралды</span>
+                                    </div>
+                                    <a href="lessons.html" class="icon-btn play-btn"><i class="fa-solid fa-play"></i></a>
+                                </li>
+                                <li>
+                                    <div class="lesson-icon bg-turquoise"><i class="fa-solid fa-earth-americas"></i></div>
+                                    <div class="lesson-details">
+                                        <h4>География: Литосфера</h4>
+                                        <div class="mini-progress"><div class="fill bg-turquoise" style="width: 30%;"></div></div>
+                                        <span>30% қаралды</span>
+                                    </div>
+                                    <a href="lessons.html" class="icon-btn play-btn"><i class="fa-solid fa-play"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIEW: My Lessons -->
+            <div id="view-lessons" class="student-view">
+                <div class="content-tabs glass-panel mb-20">
+                    <button class="tab-btn active">Барлық сабақтар</button>
+                    <button class="tab-btn">Аяқталмаған (2)</button>
+                    <button class="tab-btn">Аяқталған (14)</button>
+                </div>
+
+                <div class="lessons-grid">
+                    <!-- Incomplete Lesson -->
+                    <div class="glass-card course-card">
+                        <div class="course-img chemistry-bg">
+                            <i class="fa-solid fa-flask"></i>
+                            <span class="badge-status bg-orange">Оқылуда</span>
+                        </div>
+                        <div class="course-content">
+                            <h3>Бейметалдар қасиеттері</h3>
+                            <p>Химия 8-сынып</p>
+                            <div class="progress-track mt-10 mb-10"><div class="progress-fill bg-orange" style="width: 45%;"></div></div>
+                            <div class="flex-between">
+                                <span class="text-muted text-sm">45% аяқталды</span>
+                                <a href="lessons.html" class="btn btn-primary btn-sm">Жалғастыру</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Completed Lesson -->
+                    <div class="glass-card course-card">
+                        <div class="course-img biology-bg">
+                            <i class="fa-solid fa-dna"></i>
+                            <span class="badge-status bg-green"><i class="fa-solid fa-check"></i> Аяқталды</span>
+                        </div>
+                        <div class="course-content">
+                            <h3>Генетика негіздері</h3>
+                            <p>Биология 9-сынып</p>
+                            <div class="progress-track mt-10 mb-10"><div class="progress-fill bg-green" style="width: 100%;"></div></div>
+                            <div class="flex-between">
+                                <span class="text-green text-sm font-bold">Тест нәтижесі: 5/5</span>
+                                <a href="lessons.html" class="btn btn-outline btn-sm">Қайталау</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- New Lesson -->
+                    <div class="glass-card course-card">
+                        <div class="course-img tarbie-bg">
+                            <i class="fa-solid fa-users"></i>
+                            <span class="badge-status bg-blue">Жаңа</span>
+                        </div>
+                        <div class="course-content">
+                            <h3>Тәуелсіздік күні</h3>
+                            <p>Тәрбие сағаты</p>
+                            <div class="progress-track mt-10 mb-10"><div class="progress-fill bg-blue" style="width: 0%;"></div></div>
+                            <div class="flex-between">
+                                <span class="text-muted text-sm">Басталған жоқ</span>
+                                <a href="education.html" class="btn btn-primary btn-sm">Бастау</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIEW: Tasks and Tests -->
+            <div id="view-tasks" class="student-view">
+                <div class="dash-grid">
+                    <!-- Tasks to submit -->
+                    <div class="glass-card panel-card">
+                        <h3 class="mb-20"><i class="fa-solid fa-pen-nib text-purple"></i> Үй тапсырмалары</h3>
+                        
+                        <div class="task-submission-box border-purple mb-20">
+                            <div class="flex-between mb-10">
+                                <h4>Биология: Жасуша эссесі</h4>
+                                <span class="badge-sm bg-red">Бүгін 23:59 дейін</span>
+                            </div>
+                            <p class="text-muted text-sm mb-15">Жасуша құрылысы бойынша 150 сөзден тұратын эссе жазу.</p>
+                            
+<form class="submit-form" onsubmit="event.preventDefault(); if(typeof trackActivity === 'function') trackActivity('assignment', 'Биология: Жасуша эссесі', 'Үй тапсырмасы жіберілді'); this.innerHTML='<div class=\'text-green text-center p-20\'><i class=\'fa-solid fa-circle-check fa-2x mb-10\'></i><br>Жауап сәтті жіберілді!</div>';">
+                                <textarea rows="3" placeholder="Жауабыңызды осында жазыңыз немесе файл жүктеңіз..." required></textarea>
+                                <div class="flex-between mt-10">
+                                    <button type="button" class="btn btn-outline btn-sm"><i class="fa-solid fa-paperclip"></i> Файл тіркеу</button>
+                                    <button type="submit" class="btn btn-primary btn-sm"><i class="fa-solid fa-paper-plane"></i> Жіберу</button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <div class="task-submission-box border-green">
+                            <div class="flex-between mb-10">
+                                <h4>Химия: Зертханалық жұмыс №2</h4>
+                                <span class="badge-sm bg-green"><i class="fa-solid fa-check"></i> Тексерілді</span>
+                            </div>
+                            <p class="text-muted text-sm mb-10">Жауап жіберілген күні: 12 Қазан 2025</p>
+                            <div class="grade-box bg-green-light text-green">Баға: <strong>5 (Өте жақсы)</strong> - Мұғалім: Жарайсың, толық жауап!</div>
+                        </div>
+                    </div>
+
+                    <!-- Test Results Table -->
+                    <div class="glass-card panel-card">
+                        <h3 class="mb-20"><i class="fa-solid fa-check-double text-blue"></i> Тест нәтижелері</h3>
+                        <table class="student-table">
+                            <thead>
+                                <tr>
+                                    <th>Тақырып</th>
+                                    <th>Ұпай</th>
+                                    <th>Статус</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Жасуша құрылысы</td>
+                                    <td class="font-bold text-green">5/5</td>
+                                    <td><span class="badge-sm bg-green">Өтті</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Табиғатты аялау</td>
+                                    <td class="font-bold text-blue">4/5</td>
+                                    <td><span class="badge-sm bg-blue">Жақсы</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Бейметалдар</td>
+                                    <td class="font-bold text-red">2/5</td>
+                                    <td><span class="badge-sm bg-red">Қайталау</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIEW: Achievements -->
+            <div id="view-achievements" class="student-view">
+                <div class="glass-card panel-card">
+                    <h3 class="mb-20 text-center">Менің жетістіктерім мен марапаттарым</h3>
+                    
+                    <div class="achievements-grid mt-20">
+                        <div class="achievement-card unlocked">
+                            <div class="achieve-icon bg-gold"><i class="fa-solid fa-trophy"></i></div>
+                            <h4>Үздік оқушы</h4>
+                            <p>5 тесттен қатарынан жоғары ұпай алу.</p>
+                            <span class="date-earned">12 Қазан, 2025</span>
+                        </div>
+                        
+                        <div class="achievement-card unlocked">
+                            <div class="achieve-icon bg-purple"><i class="fa-solid fa-microscope"></i></div>
+                            <h4>Биология білгірі</h4>
+                            <p>Биология бөлімін толық аяқтау.</p>
+                            <span class="date-earned">05 Қазан, 2025</span>
+                        </div>
+
+                        <div class="achievement-card unlocked">
+                            <div class="achieve-icon bg-blue"><i class="fa-solid fa-seedling"></i></div>
+                            <h4>Алғашқы қадам</h4>
+                            <p>Алғашқы сабақты көріп бітіру.</p>
+                            <span class="date-earned">01 Қыркүйек, 2025</span>
+                        </div>
+
+                        <div class="achievement-card locked">
+                            <div class="achieve-icon"><i class="fa-solid fa-lock"></i></div>
+                            <h4>Химия шебері</h4>
+                            <p>Химиядан барлық практиканы өту.</p>
+                            <div class="progress-track mt-10"><div class="progress-fill bg-gray" style="width: 40%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="student.js"></script>
+</body>
+</html>
